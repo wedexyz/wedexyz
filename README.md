@@ -15,4 +15,4 @@ With **6+ years of hands-on experience**, **240+ GitHub repositories**, and **16
 
 ### 📫 Contact for Freelance Projects
 - Available for freelance projects on **Freelancer.com** & **Upwork**
-- Email: `[email-anda@gmail.com]`
+- Email: `wedexyz@gmail.com`
