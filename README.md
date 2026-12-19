@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Widhi Winata Sakti 👋
 
-<!--
-**wedexyz/wedexyz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electrical Engineer • Python & IoT Developer • Data Science & AI Automation**
 
-Here are some ideas to get you started:
+With **6+ years of hands-on experience**, **240+ GitHub repositories**, and **160+ Kaggle notebooks**, I help clients turn hardware, raw data, and workflows into reliable production solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Skills
+- **Embedded & IoT:** ESP32, Arduino, Sensor Integration, MQTT, Signal Processing
+- **Python & Data:** Pandas, NumPy, Matplotlib, Real-Time Visualization, Machine Learning
+- **Automation & AI:** n8n Workflows, LLM Integration (Gemini / Groq / Ollama), Telegram Bots
+
+### 📌 Featured Work
+- 📊 **Kaggle Portfolio (160+ Notebooks & 27+ Datasets):** [kaggle.com/widhiwinata](https://www.kaggle.com/widhiwinata)
+- ⚡ **Real-time Colab & Data Visualization:** Check my pinned repositories below
+
+### 📫 Contact for Freelance Projects
+- Available for freelance projects on **Freelancer.com** & **Upwork**
+- Email: `[email-anda@gmail.com]`
